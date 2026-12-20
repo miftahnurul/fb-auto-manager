@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.sqlite
+*.sqlite3
+server/playwright/session.json
+session.json
+uploads/
+public/uploads/
+scratch/
+.DS_Store
